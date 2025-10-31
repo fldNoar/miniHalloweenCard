@@ -10,17 +10,13 @@ const Card = () => {
         >
 
             <Title>Happy Halloween, UAHAHAHAH!</Title>
-            <Paragraph>Hello, my dear. I hasten to congratulate you on this wonderful Halloween evening. I want you to have a great time with your friends. Create a witches’ sabbath, fly through the night over all the disagreeable people and bring them troubles. Let them remember this evening for a long time. I love you very much.</Paragraph>
-            <Cancel
-                whileHover={{scale: 1.1}}
-            >Close</Cancel>
+            <Paragraph>Hello, my dear. I'm eager to congratulate you on this wonderful Halloween evening. I want you to have a great time with your friends. Form a witches' coven, fly over all the unwanted people overnight, and cause them trouble. Let them remember this evening for a long time. I love you very much.</Paragraph>
         </Paper>
     );
 };
 
 const Paper = styled(motion.div)`
     position: relative;
-    background-color: #fff;
     max-width: 500px;
     padding: 30px 20px;
     display: flex;
@@ -30,6 +26,7 @@ const Paper = styled(motion.div)`
     font-family: "Creepster", system-ui;
     font-weight: 400;
     font-style: normal;
+    color: #fff;
 `;
 
 const Title = styled.h1`

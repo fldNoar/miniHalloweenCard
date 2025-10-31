@@ -2,19 +2,17 @@ import React, {useState} from 'react';
 import styled from "styled-components";
 import Card from "./Card";
 import Pumpkin from "./Pumpkin";
+import Decor from "./Decor";
 
 const HalloweenCard = () => {
 
     const [isClicked, setIsClicked] = useState(false);
 
-    function handleClick() {
-        setTimeout(() => setIsClicked(true), 1000);
-    }
-
     return (
         <Container>
+            <Decor />
             {!isClicked ?
-                (<Pumpkin click={handleClick}/>) :
+                (<Pumpkin setPumpkinClick={setIsClicked}/>) :
                 (<Card />)
             }
         </Container>
@@ -29,7 +27,7 @@ const Container = styled.div`
     justify-content: center;
     align-items: center;
     overflow: hidden;
-    background: #1a1a1a;
+    background: #301934;
 `;
 
 
