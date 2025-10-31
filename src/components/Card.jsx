@@ -39,12 +39,4 @@ const Paragraph = styled.p`
     line-height: 1.6;
 `;
 
-const Cancel = styled(motion.button)`
-    padding: 8px 15px;
-    font-family: "Creepster", system-ui;
-    background: transparent;
-    border: 2px solid black;
-    border-radius: 15px;
-`;
-
 export default Card;
