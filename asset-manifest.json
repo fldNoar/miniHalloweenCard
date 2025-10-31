@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/miniHalloweenCard/static/css/main.c25ae44d.css",
+    "main.js": "/miniHalloweenCard/static/js/main.7411f8dc.js",
+    "static/media/web1.svg": "/miniHalloweenCard/static/media/web1.40117f3fda69b8b2f32095cdbb4258c2.svg",
+    "static/media/head.svg": "/miniHalloweenCard/static/media/head.ff46f235b1fceb12352060b0e978107e.svg",
+    "static/media/pumpkin.svg": "/miniHalloweenCard/static/media/pumpkin.3595de21107933e78a88462b6aeeb0e6.svg",
+    "static/media/bat.svg": "/miniHalloweenCard/static/media/bat.19bb7dcc3c192303619e10dcb0a59a17.svg",
+    "static/media/hat.svg": "/miniHalloweenCard/static/media/hat.ebed56c19dd15eb689a0cc7cec3650b6.svg",
+    "static/media/cake.svg": "/miniHalloweenCard/static/media/cake.a7cae5e498c3932c4d119c90bdc7442e.svg",
+    "static/media/drink.svg": "/miniHalloweenCard/static/media/drink.a5c3931408bd2d120117ad110b167232.svg",
+    "index.html": "/miniHalloweenCard/index.html",
+    "main.c25ae44d.css.map": "/miniHalloweenCard/static/css/main.c25ae44d.css.map",
+    "main.7411f8dc.js.map": "/miniHalloweenCard/static/js/main.7411f8dc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c25ae44d.css",
+    "static/js/main.7411f8dc.js"
+  ]
+}
